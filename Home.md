@@ -19,14 +19,14 @@ code --list-extensions
 
 ## Chrome extensions
 
-[React DevTools](https://github.com/facebook/react-devtools) 
-[Redux DevTools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)  
-[WAVE Evaluation Tool](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US)   
-[CSP Evaluator](https://chrome.google.com/webstore/detail/csp-evaluator/fjohamlofnakbnbfjkohkbdigoodcejf/related?hl=en)
+* [React DevTools](https://github.com/facebook/react-devtools) 
+* [Redux DevTools](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en)  
+* [WAVE Evaluation Tool](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh?hl=en-US)   
+* [CSP Evaluator](https://chrome.google.com/webstore/detail/csp-evaluator/fjohamlofnakbnbfjkohkbdigoodcejf/related?hl=en)
 
 ## Accessibility tools
 
-[NVDA](https://www.nvaccess.org/)
-[JAWS](https://www.freedomscientific.com/)
+* [NVDA](https://www.nvaccess.org/)
+* [JAWS](https://www.freedomscientific.com/)
 
 
