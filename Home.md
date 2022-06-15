@@ -39,3 +39,8 @@ Misc
 * [JAWS](https://www.freedomscientific.com/)
 
 
+## Developer Tools
+
+* [Fiddler Everywhere](https://www.telerik.com/fiddler/fiddler-everywhere)
+
+
