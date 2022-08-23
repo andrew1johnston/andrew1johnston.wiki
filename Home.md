@@ -50,7 +50,7 @@ Misc
 ### Commit messages
 
 * ticket number + sentence in imperative mood starting with verb
-** Verbs are: add, change, remove, fix, format, move, refactor, upgrade 
-** e.g. Add content security policy, Change input component to be accessible, Remove dead code, Fix issue with user input, Upgrade package...
+* Verbs are: add, change, remove, fix, format, move, refactor, upgrade 
+* e.g. Add content security policy, Change input component to be accessible, Remove dead code, Fix issue with user input, Upgrade package...
 * use body to further explain 
 
