@@ -53,4 +53,5 @@ Misc
 * Verbs are: add, change, remove, fix, format, move, refactor, upgrade 
 * e.g. Add content security policy, Change input component to be accessible, Remove dead code, Fix issue with user input, Upgrade package...
 * use body to further explain 
+* don't the history of your changes on main branch don't matter - squash the commit history and exclude irrelevant historical comments from body 
 
