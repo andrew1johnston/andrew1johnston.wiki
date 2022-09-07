@@ -43,6 +43,12 @@ Misc
 
 * [Fiddler Everywhere](https://www.telerik.com/fiddler/fiddler-everywhere)
 
+# Terminal configuration
+
+* Bash: [Oh My Bash](https://ohmybash.nntoan.com)
+* Zsh: [Oh my Zsh](https://ohmyz.sh)
+* Windows: [Windows terminal + Oh My Posh](https://www.hanselman.com/blog/my-ultimate-powershell-prompt-with-oh-my-posh-and-the-windows-terminal)
+
 # Development standards
 
 ## Git
