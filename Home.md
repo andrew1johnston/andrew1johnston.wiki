@@ -14,6 +14,7 @@ code --install-extension wayou.vscode-todo-highlight
 code --install-extension eamodio.gitlens
 code --install-extension paulmolluzzo.convert-css-in-js
 code --install-extension mikestead.dotenv
+code --install-extension ritwickdey.LiveServer
 code --list-extensions
 ```
 
