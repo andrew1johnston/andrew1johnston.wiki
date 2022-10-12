@@ -1,6 +1,3 @@
-Welcome to the andrew1johnston wiki!
-
-
 # Front end developer set up
 
 ## Visual Code extensions
