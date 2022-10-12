@@ -1,5 +1,5 @@
 ## Proxy 
-This is the webpack dev server proxy - configuration is forwarded to it, which in turn uses http-proxy-middleware.
+This is the webpack dev server proxy - configuration is forwarded to it, which in turn uses `http-proxy-middleware` node package.
 See 
 * https://webpack.js.org/configuration/dev-server/#devserverproxy
 * https://github.com/chimurai/http-proxy-middleware
