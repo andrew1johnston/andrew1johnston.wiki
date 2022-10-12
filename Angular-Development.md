@@ -37,4 +37,4 @@ Logging will show in terminal serving the UI like:
   [webpack-dev-server] [HPM] GET /api/v1/users -> http://localhost:3333
 ```
 
-NB. Chrome network tab will no show the redirect URLs
+NB. Chrome network tab will show the original URLs requested - redirection happens webpack dev server side
