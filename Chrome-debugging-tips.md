@@ -16,7 +16,9 @@ Replay network requests from the network tab.
 
 <img width="311" alt="image" src="https://user-images.githubusercontent.com/55157448/233773278-06e43b71-8a3a-4d4a-8ee9-36ff9c2fb555.png">
 
-You can also fake backend problems by blocking the network requests from here too.
+You can also fake backend service being down by blocking the network requests from here too
+
+<img width="241" alt="image" src="https://user-images.githubusercontent.com/55157448/233773460-4c8d01a3-ec82-4672-bfc9-92389dc97011.png">
 
 Mimic slow network requests
 
