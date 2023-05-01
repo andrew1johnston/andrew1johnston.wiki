@@ -12,6 +12,10 @@ On sources tab, widen the view to show the right hand panel, under the debug pan
 
 ## Networking
 
+Enable large request rows to see more detail.
+
+<img width="916" alt="image" src="https://user-images.githubusercontent.com/55157448/235430551-9ae94c73-547d-43b1-809c-ac127e70a538.png">
+
 Replay network requests from the network tab.
 
 <img width="311" alt="image" src="https://user-images.githubusercontent.com/55157448/233773278-06e43b71-8a3a-4d4a-8ee9-36ff9c2fb555.png">
