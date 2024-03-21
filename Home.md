@@ -49,6 +49,10 @@ Misc
 
 * [Fiddler Everywhere](https://www.telerik.com/fiddler/fiddler-everywhere)
 
+### Performance
+* [webpack-bundle-analyzer](https://www.npmjs.com/package/webpack-bundle-analyzer)
+* [source-map-explorer](https://www.npmjs.com/package/source-map-explorer)
+
 # Terminal configuration
 
 * Bash: [Oh My Bash](https://ohmybash.nntoan.com)
