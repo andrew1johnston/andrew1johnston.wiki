@@ -58,3 +58,18 @@ Misc
 * Bash: [Oh My Bash](https://ohmybash.nntoan.com)
 * Zsh: [Oh my Zsh](https://ohmyz.sh)
 * Windows: [Windows terminal + Oh My Posh](https://www.hanselman.com/blog/my-ultimate-powershell-prompt-with-oh-my-posh-and-the-windows-terminal)
+
+
+## Git config
+
+```shell
+# create git aliases
+git config --global alias.pushf   'push --force-with-lease'
+git config --global alias.logp    'log --pretty="%h   %cn   %s"'
+git config --global alias.last    'log -1 HEAD --stat'
+git config --global alias.cherryp 'cherry-pick --no-commit'
+git config --global alias.logpd   'log --pretty=format:"%h %ad %s" --date=format:"%Y-%m-%d"'
+
+# list all aliases
+git config --get-regexp alias
+```
