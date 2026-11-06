@@ -1,6 +1,9 @@
 ## Tables
 
-* number columns formatted with tabular font
+* number columns - for number comparison across rows
+  * columns formatted with tabular font
+  * right align
+* columns of fixed width content - centre
 
 ## Language
 
