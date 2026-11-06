@@ -8,4 +8,8 @@
 * use body to further explain
 * the history of your changes on a feature branch usually isn't relevant on main branch - squash the commit history and exclude irrelevant historical comments from body
 
+## Development environment setup
+
+* dev environment setup should be scripted 
+
 
